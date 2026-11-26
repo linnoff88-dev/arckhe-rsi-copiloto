@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![RSI Copiloto](guia/assets/banner.jpg)](https://inematds.github.io/rsi-copiloto/guia/es/)
+[![RSI Copiloto](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
-Asistente local con IA, memoria, tareas y ciclos de mejora supervisada para personas particulares, profesionales independientes y pequeñas empresas. **Proyecto separado de la [investigación RSI (en portugués)](https://inematds.github.io/rsi/guia/)**.
+Asistente local con IA, memoria, tareas y ciclos de mejora supervisada para personas particulares, profesionales independientes y pequeñas empresas. **Proyecto separado de la [investigación RSI (en portugués)](https://linnoff88-dev.github.io/arckhe-/guia/)**.
 
-**[Probar demostración](https://inematds.github.io/rsi-copiloto/app/es/)** · **[Guía de uso](https://inematds.github.io/rsi-copiloto/guia/es/)**
+**[Probar demostración](https://linnoff88-dev.github.io/arckhe-/app/es/)** · **[Guía de uso](https://linnoff88-dev.github.io/arckhe-/guia/es/)**
 
 La demostración usa ejemplos programados y almacenamiento del navegador. La versión local llama a una IA real mediante OpenRouter y guarda datos en SQLite. La interfaz de la demostración pública ya está disponible en PT/EN/ES; la guía y el README también están traducidos.
 
@@ -15,7 +15,7 @@ La demostración usa ejemplos programados y almacenamiento del navegador. La ver
 Python 3.11+ y Git. Sin dependencias Python adicionales.
 
 ```bash
-git clone https://github.com/inematds/rsi-copiloto.git
+git clone https://github.com/linnoff88-dev/rsi-copiloto.git
 cd rsi-copiloto
 python3 -m rsi.server
 ```
@@ -55,7 +55,7 @@ python3 -m scripts.smoke_live
 
 [Plan (en portugués)](docs/PLANO-IMPLEMENTACAO.md) · [Operación (en portugués)](docs/OPERACAO.md) · [Validación (en portugués)](docs/VALIDACAO.md) · [Registro de cambios (en portugués)](CHANGELOG.md)
 
-Proyecto abierto y gratuito de investigación y educación de [INEMA.CLUB](https://inema.club).
+Proyecto abierto y gratuito de investigación y educación de [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ## Misión y LOOP-R: dos ciclos conectados.
 

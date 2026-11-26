@@ -8,11 +8,11 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![RSI Copiloto](guia/assets/banner.jpg)](https://inematds.github.io/rsi-copiloto/guia/)
+[![RSI Copiloto](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
-Assistente local com IA, memêÂ³ria, tarefas e ciclos de melhoria supervisionada para pessoas fêÂ­sicas, profissionais independentes e pequenas empresas. **Projeto separado da [pesquisa RSI](https://inematds.github.io/rsi/guia/)**.
+Assistente local com IA, memêÂ³ria, tarefas e ciclos de melhoria supervisionada para pessoas fêÂ­sicas, profissionais independentes e pequenas empresas. **Projeto separado da [pesquisa RSI](https://linnoff88-dev.github.io/arckhe-/guia/)**.
 
-**[Experimentar demonstraêÂ§êÂ£o](https://inematds.github.io/rsi-copiloto/app/)** êÂ· **[Guia de uso](https://inematds.github.io/rsi-copiloto/guia/)**
+**[Experimentar demonstraêÂ§êÂ£o](https://linnoff88-dev.github.io/arckhe-/app/)** êÂ· **[Guia de uso](https://linnoff88-dev.github.io/arckhe-/guia/)**
 
 A demonstraêÂ§êÂ£o usa exemplos programados e armazenamento do navegador. A versêÂ£o local chama IA real via OpenRouter e persiste dados em SQLite. A demonstraêÂ§êÂ£o agora oferece interface PT/EN/ES; o guia e o README tambêÂ©m estêÂ£o traduzidos.
 
@@ -21,7 +21,7 @@ A demonstraêÂ§êÂ£o usa exemplos programados e armazenamento do navegad
 Python 3.11+ e Git. Sem dependêÂªncias Python adicionais.
 
 ```bash
-git clone https://github.com/inematds/rsi-copiloto.git
+git clone https://github.com/linnoff88-dev/rsi-copiloto.git
 cd rsi-copiloto
 python3 -m rsi.server
 ```
@@ -61,7 +61,7 @@ python3 -m scripts.smoke_live
 
 [Plano](docs/PLANO-IMPLEMENTACAO.md) êÂ· [OperaêÂ§êÂ£o](docs/OPERACAO.md) êÂ· [ValidaêÂ§êÂ£o](docs/VALIDACAO.md) êÂ· [Changelog](CHANGELOG.md)
 
-Projeto aberto e gratuito de pesquisa e educaêÂ§êÂ£o do [INEMA.CLUB](https://inema.club).
+Projeto aberto e gratuito de pesquisa e educaêÂ§êÂ£o do [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ## MissêÂ£o e LOOP-R: dois ciclos conectados.
 

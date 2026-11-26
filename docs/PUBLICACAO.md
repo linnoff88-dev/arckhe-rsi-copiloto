@@ -13,11 +13,11 @@ Detalhes: [VALIDACAO.md](VALIDACAO.md) e [SMOKE-MISSOES.json](SMOKE-MISSOES.json
 
 ## Endereços verificados
 
-- Aplicativo público: https://inematds.github.io/rsi-copiloto/app/
-- Guia PT: https://inematds.github.io/rsi-copiloto/guia/
-- Guia EN: https://inematds.github.io/rsi-copiloto/guia/en/
-- Guia ES: https://inematds.github.io/rsi-copiloto/guia/es/
-- Código: https://github.com/inematds/rsi-copiloto
+- Aplicativo público: https://linnoff88-dev.github.io/arckhe-/app/
+- Guia PT: https://linnoff88-dev.github.io/arckhe-/guia/
+- Guia EN: https://linnoff88-dev.github.io/arckhe-/guia/en/
+- Guia ES: https://linnoff88-dev.github.io/arckhe-/guia/es/
+- Código: https://github.com/linnoff88-dev/rsi-copiloto
 - Aplicativo local com IA: http://127.0.0.1:8765/app/
 
 App, guias, JavaScript, catálogo de rotinas e imagens retornaram HTTP 200. Workflow GitHub Actions `36106240022` concluído com sucesso após habilitar Pages. Smoke no site publicado confirmou navegaçêo, criaçêo de tarefa e persistência após recarga, sem erros de página.
@@ -28,10 +28,10 @@ Serviço local `rsi-copiloto.service` ativo no systemd do usuário, credencial d
 
 | Repositório | Commit | Alteraçêo |
 |---|---|---|
-| inematds/rsi-copiloto | `78c97b0` | Sistema, guia e deploy inicial |
+| linnoff88-dev/rsi-copiloto | `78c97b0` | Sistema, guia e deploy inicial |
 | NeiMaldaner/portal | `2ba8504` | Projeto, novidade e guias EN/ES (id de traduçêo 10005) |
-| inematds/inemabuscas | `63da589` | Projeto no índice de busca |
-| inematds/inemapro | `63dd5e2` | Classificaçêo, base e catálogo PRO |
+| linnoff88-dev/ARCKHÉbuscas | `63da589` | Projeto no índice de busca |
+| linnoff88-dev/ARCKHÉpro | `63dd5e2` | Classificaçêo, base e catálogo PRO |
 
 Portal: aparece no quadro Últimas Atualizações de Projetos e nas seções de traduções EN/ES conforme o deploy automático via git. O grid de projetos está oculto na home; nêo foi religado. PRO recebe catálogo e busca. Nenhum painel ou status de Vercel foi consultado; a conclusêo dessa publicaçêo é o push no origin.
 
@@ -54,4 +54,4 @@ A base deduplicada classifica 100% dos cursos/projetos. Novo ID: `projeto:rsi-co
 
 ## Preservaçêo de outras sessões
 
-A publicaçêo usou cópias isoladas em `/tmp/rsi-publish/`, mantendo intactas as alterações pendentes nos checkouts compartilhados. `inemabuscas` tem o remoto de rastreamento próprio; o alias origin antigo da pasta original aponta ao monorepo. O origin foi ajustado somente na cópia isolada. O pipeline da skill atualiza-portal foi executado por etapas com os diretórios isolados e as mesmas validações, sem chamar o script de caminhos fixos sobre as pastas compartilhadas.
+A publicaçêo usou cópias isoladas em `/tmp/rsi-publish/`, mantendo intactas as alterações pendentes nos checkouts compartilhados. `ARCKHÉbuscas` tem o remoto de rastreamento próprio; o alias origin antigo da pasta original aponta ao monorepo. O origin foi ajustado somente na cópia isolada. O pipeline da skill atualiza-portal foi executado por etapas com os diretórios isolados e as mesmas validações, sem chamar o script de caminhos fixos sobre as pastas compartilhadas.
