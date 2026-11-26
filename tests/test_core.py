@@ -18,7 +18,7 @@ class FakeProvider:
         if self.fail: raise Problem('Falha simulada',502)
         if 'current' in payload:
             return {'name':'Mais claro','prompt':'Explicite as lacunas e os próximos passos.','rationale':'Melhoria proposta com base no feedback.'},{'tokens':20,'cost':0,'model':self.model,'seconds':0}
-        return {'title':'Entrega de teste','answer':'Organize as informações fornecidas, prepare o rascunho e revise o resultado antes de compartilhar. Não há preço confirmado.','assumptions':['Preço não fornecido.'],'actions':['Conferir escopo','Confirmar dados'],'sources':[m['id'] for m in payload['context']]},{'tokens':20,'cost':0,'model':self.model,'seconds':0}
+        return {'title':'Entrega de teste','answer':'Organize as informações fornecidas, prepare o rascunho e revise o resultado antes de compartilhar. Nêo há preço confirmado.','assumptions':['Preço nêo fornecido.'],'actions':['Conferir escopo','Confirmar dados'],'sources':[m['id'] for m in payload['context']]},{'tokens':20,'cost':0,'model':self.model,'seconds':0}
 
 class CoreTest(unittest.TestCase):
     def setUp(self):
@@ -30,7 +30,7 @@ class CoreTest(unittest.TestCase):
         self.assertEqual(Service(Store(self.store.path),self.provider).state()['tasks'][0]['status'],'done')
         self.action('profile',profile='empresa');self.assertEqual(self.svc.state()['tasks'][0]['profile'],'pessoal')
     def test_invalid_inputs_do_not_mutate(self):
-        for action,d in [('task.add',{'title':'','due':''}),('task.add',{'title':'A','due':'amanhã'}),('profile',{'profile':'x'}),('run',{'prompt':1})]:
+        for action,d in [('task.add',{'title':'','due':''}),('task.add',{'title':'A','due':'amanhê'}),('profile',{'profile':'x'}),('run',{'prompt':1})]:
             with self.assertRaises(Problem): self.svc.action(action,d)
         self.assertFalse(self.store.read()['tasks']);self.assertFalse(self.provider.requests)
     def test_memory_scoping_and_sources(self):

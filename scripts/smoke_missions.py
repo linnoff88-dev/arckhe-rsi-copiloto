@@ -4,13 +4,13 @@ from pathlib import Path
 from rsi.core import Service,Store
 with tempfile.TemporaryDirectory() as tmp:
     svc=Service(Store(Path(tmp)/'smoke.db'))
-    m=svc.action('mission.create',{'goal':'Crie dois documentos para uma loja fictícia: primeiro uma proposta de 4 posts com escopo e exclusões; depois uma mensagem curta de apresentação da proposta. Organize em duas etapas de produção de texto, sem envio externo. Preço e prazo ainda não definidos.'})['result']
+    m=svc.action('mission.create',{'goal':'Crie dois documentos para uma loja fictícia: primeiro uma proposta de 4 posts com escopo e exclusões; depois uma mensagem curta de apresentaçêo da proposta. Organize em duas etapas de produçêo de texto, sem envio externo. Preço e prazo ainda nêo definidos.'})['result']
     def action(name,**kwargs):
         global m
         m=svc.action('mission.'+name,{'id':m['id'],'revision':m['revision'],**kwargs})['result']
         assert not m['error'],m['error']
     assert all(x['kind']=='draft' for x in m['steps'])
-    action('start');action('revise',note='Explicite que fotos e aprovação do material são responsabilidade do cliente fictício. Não invente preço.')
+    action('start');action('revise',note='Explicite que fotos e aprovaçêo do material sêo responsabilidade do cliente fictício. Nêo invente preço.')
     while m['status']=='review': action('approve',note='Fluxo verificado com dados fictícios; seguir para a próxima etapa.',rating=4)
     assert m['status']=='completed'
     c=svc.action('candidate',{'goal':'Incluir dependências e exclusões em propostas futuras.','mission':m['id']})['result']

@@ -65,7 +65,7 @@ Click “Aprovar e executar próxima etapa” (approve and run the next step) to
 
 **Execute → Measure → Critique → Propose → Test → Validate → Promote → Repeat**
 
-After completion, view your average rating and revision count. Click “Iniciar LOOP-R desta missão” (start this mission’s LOOP-R). The AI receives this evidence, critiques failures and proposes a candidate instruction. In the lab, compare both versions, read the answers, record your assessment and only then promote.
+After completion, view your average rating and revision count. Click “Iniciar LOOP-R desta missêo” (start this mission’s LOOP-R). The AI receives this evidence, critiques failures and proposes a candidate instruction. In the lab, compare both versions, read the answers, record your assessment and only then promote.
 
 New missions use the promoted instruction. Missions already started retain their original version. This is supervised improvement of instructions and procedures, without training model weights. The three general tests check structure; they do not prove better quality or financial results.
 

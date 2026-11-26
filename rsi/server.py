@@ -41,36 +41,36 @@ def make_handler(service,port,token=None):
             self.end_headers()
             self.wfile.write(payload)
         def do_GET(self):
-            if not self.allowed_host(): return self.respond(403,{'error':'Host não autorizado.'})
+            if not self.allowed_host(): return self.respond(403,{'error':'Host nêo autorizado.'})
             path=urlsplit(self.path).path
             if path=='/api/session':
                 return self.respond(200,{'token':token})
             if path.startswith('/api/'):
                 if not hmac.compare_digest(self.headers.get('X-RSI-Token',''),token):
-                    return self.respond(403,{'error':'Recarregue a página para abrir a sessão local.'})
+                    return self.respond(403,{'error':'Recarregue a página para abrir a sessêo local.'})
                 if path=='/api/state': return self.respond(200,service.state())
-                return self.respond(404,{'error':'Rota não encontrada.'})
+                return self.respond(404,{'error':'Rota nêo encontrada.'})
             if path=='/': path='/app/index.html'
             if path.endswith('/'): path+='index.html'
             file=(ROOT/unquote(path).lstrip('/')).resolve()
             if not any(file.is_relative_to(ROOT/p) for p in ['app','guia','capa']) or not file.is_file():
-                return self.respond(404,'Arquivo não encontrado.','text/plain; charset=utf-8')
+                return self.respond(404,'Arquivo nêo encontrado.','text/plain; charset=utf-8')
             mime=mimetypes.guess_type(file)[0] or 'application/octet-stream'
             return self.respond(200,file.read_bytes(),mime)
         def do_POST(self):
-            if not self.allowed_host(): return self.respond(403,{'error':'Host não autorizado.'})
+            if not self.allowed_host(): return self.respond(403,{'error':'Host nêo autorizado.'})
             origin=self.headers.get('Origin')
             if origin and origin not in {f'http://{host}' for host in hosts}:
-                return self.respond(403,{'error':'Origem não autorizada.'})
+                return self.respond(403,{'error':'Origem nêo autorizada.'})
             if not hmac.compare_digest(self.headers.get('X-RSI-Token',''),token):
-                return self.respond(403,{'error':'Sessão inválida. Recarregue a página.'})
-            if urlsplit(self.path).path!='/api/action': return self.respond(404,{'error':'Rota não encontrada.'})
+                return self.respond(403,{'error':'Sessêo inválida. Recarregue a página.'})
+            if urlsplit(self.path).path!='/api/action': return self.respond(404,{'error':'Rota nêo encontrada.'})
             if self.headers.get_content_type()!='application/json': return self.respond(415,{'error':'Use JSON.'})
             try:
                 size=int(self.headers.get('Content-Length','0'))
-                if not 0<size<=MAX_BODY: raise Problem('Arquivo ou solicitação muito grande.',413)
+                if not 0<size<=MAX_BODY: raise Problem('Arquivo ou solicitaçêo muito grande.',413)
                 data=json.loads(self.rfile.read(size))
-                if not isinstance(data,dict) or not isinstance(data.get('data',{}),dict): raise Problem('Solicitação inválida.')
+                if not isinstance(data,dict) or not isinstance(data.get('data',{}),dict): raise Problem('Solicitaçêo inválida.')
                 result=service.action(data.get('action'),data.get('data',{}))
                 return self.respond(200,result)
             except Problem as e: return self.respond(e.status,{'error':str(e)})

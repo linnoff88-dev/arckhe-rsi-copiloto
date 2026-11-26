@@ -29,7 +29,7 @@ class MissionTests(unittest.TestCase):
         m=self.act('approve',m,note='Agora ficou bom',rating=4);self.assertEqual(m['current'],1)
         payload=self.provider.requests[-1][1]['demand'];self.assertIn('Agora ficou bom',payload);self.assertIn('approved_results',payload)
         m=self.act('approve',m,note='Conferido',rating=5);self.assertEqual(m['status'],'completed')
-        c=self.svc.action('candidate',{'mission':m['id'],'goal':'Evitar omissão de exclusões'})['result']
+        c=self.svc.action('candidate',{'mission':m['id'],'goal':'Evitar omissêo de exclusões'})['result']
         evidence=self.provider.requests[-1][1]['mission_evidence'];self.assertEqual(evidence['steps'][0]['attempts'],2);self.assertEqual(c['mission'],m['id'])
         e=self.svc.action('evaluate',{'id':c['id']})['result']
         self.svc.action('promote',{'id':e['id'],'approved':True,'review':'Revisei os casos'})

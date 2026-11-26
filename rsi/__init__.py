@@ -1,1 +1,1 @@
-"""RSI Copiloto: supervisão, memória e evolução de instruções."""
+"""RSI Copiloto: supervisêo, memória e evoluçêo de instruções."""

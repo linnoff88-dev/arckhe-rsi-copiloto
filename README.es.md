@@ -65,7 +65,7 @@ Pulse “Aprovar e executar próxima etapa” (aprobar y ejecutar la siguiente e
 
 **Ejecutar → Medir → Criticar → Proponer → Probar → Validar → Promover → Repetir**
 
-Al finalizar, consulte su nota media y la cantidad de correcciones. Pulse “Iniciar LOOP-R desta missão” (iniciar el LOOP-R de esta misión). La IA recibe esas evidencias, analiza las fallas y propone una instrucción candidata. En el laboratorio, compare las versiones, lea las respuestas, registre su evaluación y después promueva.
+Al finalizar, consulte su nota media y la cantidad de correcciones. Pulse “Iniciar LOOP-R desta missêo” (iniciar el LOOP-R de esta misión). La IA recibe esas evidencias, analiza las fallas y propone una instrucción candidata. En el laboratorio, compare las versiones, lea las respuestas, registre su evaluación y después promueva.
 
 Las nuevas misiones usan la instrucción promovida. Las ya iniciadas conservan su versión original. Es una mejora supervisada de instrucciones y procedimientos, sin entrenar los pesos del modelo. Los tres casos generales evalúan estructura; no demuestran mejora de calidad ni resultados financieros.
 

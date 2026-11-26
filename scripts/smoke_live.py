@@ -10,8 +10,8 @@ def main():
         svc=Service(Store(Path(tmp)/'smoke.db'),provider)
         def act(a,**d):return svc.action(a,d)['result']
         act('profile',profile='autonomo')
-        act('memory.add',title='Política de proposta',body='Toda proposta de posts inclui duas rodadas de revisão. Preço somente após validar escopo.')
-        run=act('run',prompt='Prepare uma proposta de 4 posts para uma loja fictícia. Ainda não temos preço. Use a política de proposta.')
+        act('memory.add',title='Política de proposta',body='Toda proposta de posts inclui duas rodadas de revisêo. Preço somente após validar escopo.')
+        run=act('run',prompt='Prepare uma proposta de 4 posts para uma loja fictícia. Ainda nêo temos preço. Use a política de proposta.')
         assert run['output']['answer'] and run['output']['sources']
         act('feedback',id=run['id'],rating=4,note='Boa proposta. Explicite sempre o que falta confirmar antes de começar.')
         candidate=act('candidate',goal='Explicitar lacunas e colocar um próximo passo verificável no fim.')
