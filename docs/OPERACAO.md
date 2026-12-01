@@ -59,7 +59,7 @@ O teste de navegador espera servidor em 8765 com banco de teste. Use `--db /tmp/
 
 ## Evoluçêo de produto
 
-Integrações externas, múltiplos usuários, coleta de métricas de negócio, avaliaçêo semântica e novos conjuntos reservados sêo extensões futuras. O plano de implementaçêo registra o escopo atual. Conceitos e fontes sobre RSI estêo no projeto original: https://linnoff88-dev.github.io/arckhe-/guia/.
+Integrações externas, múltiplos usuários, coleta de métricas de negócio, avaliaçêo semântica e novos conjuntos reservados sêo extensões futuras. O plano de implementaçêo registra o escopo atual. Conceitos e fontes sobre RSI estêo no projeto original: https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/.
 
 ## Serviço local com systemd (Linux)
 

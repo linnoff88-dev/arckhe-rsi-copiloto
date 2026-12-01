@@ -13,11 +13,11 @@ Detalhes: [VALIDACAO.md](VALIDACAO.md) e [SMOKE-MISSOES.json](SMOKE-MISSOES.json
 
 ## Endereços verificados
 
-- Aplicativo público: https://linnoff88-dev.github.io/arckhe-/app/
-- Guia PT: https://linnoff88-dev.github.io/arckhe-/guia/
-- Guia EN: https://linnoff88-dev.github.io/arckhe-/guia/en/
-- Guia ES: https://linnoff88-dev.github.io/arckhe-/guia/es/
-- Código: https://github.com/linnoff88-dev/rsi-copiloto
+- Aplicativo público: https://linnoff88-dev.github.io/arckhe-rsi-copiloto/arckhe-/app/
+- Guia PT: https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/
+- Guia EN: https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/en/
+- Guia ES: https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/es/
+- Código: https://github.com/linnoff88-dev/arckhe-rsi-copiloto
 - Aplicativo local com IA: http://127.0.0.1:8765/app/
 
 App, guias, JavaScript, catálogo de rotinas e imagens retornaram HTTP 200. Workflow GitHub Actions `36106240022` concluído com sucesso após habilitar Pages. Smoke no site publicado confirmou navegaçêo, criaçêo de tarefa e persistência após recarga, sem erros de página.

@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![RSI Copiloto](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![RSI Copiloto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/es/)
 
-Asistente local con IA, memoria, tareas y ciclos de mejora supervisada para personas particulares, profesionales independientes y pequeñas empresas. **Proyecto separado de la [investigación RSI (en portugués)](https://linnoff88-dev.github.io/arckhe-/guia/)**.
+Asistente local con IA, memoria, tareas y ciclos de mejora supervisada para personas particulares, profesionales independientes y pequeñas empresas. **Proyecto separado de la [investigación RSI (en portugués)](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/)**.
 
-**[Probar demostración](https://linnoff88-dev.github.io/arckhe-/app/es/)** · **[Guía de uso](https://linnoff88-dev.github.io/arckhe-/guia/es/)**
+**[Probar demostración](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/arckhe-/app/es/)** · **[Guía de uso](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/es/)**
 
 La demostración usa ejemplos programados y almacenamiento del navegador. La versión local llama a una IA real mediante OpenRouter y guarda datos en SQLite. La interfaz de la demostración pública ya está disponible en PT/EN/ES; la guía y el README también están traducidos.
 
@@ -15,7 +15,7 @@ La demostración usa ejemplos programados y almacenamiento del navegador. La ver
 Python 3.11+ y Git. Sin dependencias Python adicionales.
 
 ```bash
-git clone https://github.com/linnoff88-dev/rsi-copiloto.git
+git clone https://github.com/linnoff88-dev/arckhe-rsi-copiloto.git
 cd rsi-copiloto
 python3 -m rsi.server
 ```

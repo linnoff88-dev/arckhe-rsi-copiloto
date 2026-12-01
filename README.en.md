@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![RSI Copiloto](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![RSI Copiloto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/en/)
 
-A local AI assistant with memory, tasks, and supervised improvement cycles for individuals, independent professionals, and small businesses. **A separate project from the [RSI research (in Portuguese)](https://linnoff88-dev.github.io/arckhe-/guia/)**.
+A local AI assistant with memory, tasks, and supervised improvement cycles for individuals, independent professionals, and small businesses. **A separate project from the [RSI research (in Portuguese)](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/)**.
 
-**[Try the demo](https://linnoff88-dev.github.io/arckhe-/app/en/)** · **[User guide](https://linnoff88-dev.github.io/arckhe-/guia/en/)**
+**[Try the demo](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/arckhe-/app/en/)** · **[User guide](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/en/)**
 
 The demo uses scripted examples and browser storage. The local version calls real AI through OpenRouter and persists data in SQLite. The public demo interface is now available in PT/EN/ES; the guide and README are also translated.
 
@@ -15,7 +15,7 @@ The demo uses scripted examples and browser storage. The local version calls rea
 Python 3.11+ and Git. No additional Python dependencies.
 
 ```bash
-git clone https://github.com/linnoff88-dev/rsi-copiloto.git
+git clone https://github.com/linnoff88-dev/arckhe-rsi-copiloto.git
 cd rsi-copiloto
 python3 -m rsi.server
 ```

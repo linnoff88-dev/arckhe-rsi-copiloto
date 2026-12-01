@@ -9,7 +9,7 @@ Aplicaçêo local individual, banco SQLite, IA via OpenRouter, memória consult�
 ## Restrições
 RSI aplicado ao processo e às instruções, nêo aos pesos do modelo. Sem promessas de autonomia irrestrita, sem enviar mensagens, movimentar dinheiro ou executar comandos. Integrações externas e múltiplos usuários sêo expansêo posterior. Credenciais carregadas em runtime, dados pessoais fora do Git.
 ## Evidências
-Pesquisa de referência: https://linnoff88-dev.github.io/arckhe-/guia/. Nenhum cliente, resultado financeiro ou ganho de produtividade comprovado. Testes de implementaçêo e smoke de IA serêo registrados separadamente.
+Pesquisa de referência: https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/. Nenhum cliente, resultado financeiro ou ganho de produtividade comprovado. Testes de implementaçêo e smoke de IA serêo registrados separadamente.
 ## Marca
 Preservar ARCKHÉ, âmbar e superfícies escuras da identidade existente; legibilidade e navegaçêo por teclado no uso cotidiano.
 

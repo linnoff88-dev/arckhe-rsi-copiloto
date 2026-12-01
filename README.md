@@ -1,85 +1,72 @@
-ï»¿# RSI Copiloto
+# RSI Copiloto
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
+[![RSI Copiloto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/)
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+Assistente local com IA, memória, tarefas e ciclos de melhoria supervisionada para pessoas físicas, profissionais independentes e pequenas empresas. **Projeto separado da [pesquisa RSI](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/)**.
 
-[![RSI Copiloto](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+**[Experimentar demonstração](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/app/)** · **[Guia de uso](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/)**
 
-Assistente local com IA, memêÂ³ria, tarefas e ciclos de melhoria supervisionada para pessoas fêÂ­sicas, profissionais independentes e pequenas empresas. **Projeto separado da [pesquisa RSI](https://linnoff88-dev.github.io/arckhe-/guia/)**.
-
-**[Experimentar demonstraêÂ§êÂ£o](https://linnoff88-dev.github.io/arckhe-/app/)** êÂ· **[Guia de uso](https://linnoff88-dev.github.io/arckhe-/guia/)**
-
-A demonstraêÂ§êÂ£o usa exemplos programados e armazenamento do navegador. A versêÂ£o local chama IA real via OpenRouter e persiste dados em SQLite. A demonstraêÂ§êÂ£o agora oferece interface PT/EN/ES; o guia e o README tambêÂ©m estêÂ£o traduzidos.
+A demonstração usa exemplos programados e armazenamento do navegador. A versão local chama IA real via OpenRouter e persiste dados em SQLite. A demonstração agora oferece interface PT/EN/ES; o guia e o README também estão traduzidos.
 
 ## Rodar
 
-Python 3.11+ e Git. Sem dependêÂªncias Python adicionais.
+Python 3.11+ e Git. Sem dependências Python adicionais.
 
 ```bash
-git clone https://github.com/linnoff88-dev/rsi-copiloto.git
+git clone https://github.com/linnoff88-dev/arckhe-rsi-copiloto.git
 cd rsi-copiloto
 python3 -m rsi.server
 ```
 
 Abra **http://127.0.0.1:8765/app/**. O servidor atende somente em loopback; uso individual.
 
-A credencial `OPENROUTER_API_KEY` êÂ© lida do ambiente ou do arquivo apontado por `RSI_ENV_FILE`. Na mêÂ¡quina do autor, tambêÂ©m procura `~/projetos/openpcbotv2/.env` e `~/projetos/wifi/.env`. NêÂ£o copie chaves para este repositêÂ³rio.
+A credencial `OPENROUTER_API_KEY` é lida do ambiente ou do arquivo apontado por `RSI_ENV_FILE`. Na máquina do autor, também procura `~/projetos/openpcbotv2/.env` e `~/projetos/wifi/.env`. Não copie chaves para este repositório.
 
 ```bash
 RSI_ENV_FILE="$HOME/.config/minhas-credenciais.env" python3 -m rsi.server
 ```
 
-O arquivo indicado precisa conter `OPENROUTER_API_KEY`. ConfiguraêÂ§êÂ£o opcional: `RSI_MODEL` (padrêÂ£o `openai/gpt-5.4-nano`), `RSI_DAILY_CALLS` (50 tentativas/dia UTC), `RSI_DB`, `--port`, `--db`, `--no-scheduler`. AtêÂ© 2.400 tokens de saêÂ­da por chamada. Limite de chamadas nêÂ£o equivale a teto financeiro.
+O arquivo indicado precisa conter `OPENROUTER_API_KEY`. Configuração opcional: `RSI_MODEL` (padrão `openai/gpt-5.4-nano`), `RSI_DAILY_CALLS` (50 tentativas/dia UTC), `RSI_DB`, `--port`, `--db`, `--no-scheduler`. Até 2.400 tokens de saída por chamada. Limite de chamadas não equivale a teto financeiro.
 
 ## O que funciona
 
-- TrêÂªs espaêÂ§os: pessoal, autêÂ´nomo e pequena empresa; nove rotinas prontas.
-- Entregas com lacunas, fontes de memêÂ³ria, prêÂ³ximos passos, tokens e custo informado.
+- Três espaços: pessoal, autônomo e pequena empresa; nove rotinas prontas.
+- Entregas com lacunas, fontes de memória, próximos passos, tokens e custo informado.
 - Tarefas, conhecimento por perfil e contexto recuperado por palavras.
-- Feedback, proposta de instruêÂ§êÂ£o, comparaêÂ§êÂ£o atual/candidata em trêÂªs casos, revisêÂ£o humana, promoêÂ§êÂ£o e reversêÂ£o.
-- Rotinas diêÂ¡rias opcionais com servidor aberto; falha pausa a rotina.
-- HistêÂ³rico, backup JSON/restauraêÂ§êÂ£o, tarefas CSV e calendêÂ¡rio `.ics`.
+- Feedback, proposta de instrução, comparação atual/candidata em três casos, revisão humana, promoção e reversão.
+- Rotinas diárias opcionais com servidor aberto; falha pausa a rotina.
+- Histórico, backup JSON/restauração, tarefas CSV e calendário `.ics`.
 
-O ciclo melhora instruêÂ§êÂµes e processos, **nêÂ£o os pesos do modelo**. Os checks sêÂ£o estruturais, nêÂ£o provam verdade ou ganho de negêÂ³cio. A instruêÂ§êÂ£o ativa vale para os trêÂªs espaêÂ§os. A IA nêÂ£o envia mensagens, movimenta dinheiro nem executa comandos. IntegraêÂ§êÂµes externas e mêÂºltiplos usuêÂ¡rios sêÂ£o etapas futuras.
+O ciclo melhora instruções e processos, **não os pesos do modelo**. Os checks são estruturais, não provam verdade ou ganho de negócio. A instrução ativa vale para os três espaços. A IA não envia mensagens, movimenta dinheiro nem executa comandos. Integrações externas e múltiplos usuários são etapas futuras.
 
 ## Dados
 
-SQLite em `~/.local/share/arckhe-rsi-copiloto/state.sqlite3`, fora do diretêÂ³rio publicado. A API recebe demanda, perfil, instruêÂ§êÂ£o e atêÂ© cinco memêÂ³rias relevantes. Backup contêÂ©m dados dos trêÂªs espaêÂ§os: mantenha-o privado. Importar pausa recorrêÂªncias e exige nova avaliaêÂ§êÂ£o antes de promover instruêÂ§êÂµes; o limite diêÂ¡rio de uso local êÂ© preservado.
+SQLite em `~/.local/share/arckhe-rsi-copiloto/state.sqlite3`, fora do diretório publicado. A API recebe demanda, perfil, instrução e até cinco memórias relevantes. Backup contém dados dos três espaços: mantenha-o privado. Importar pausa recorrências e exige nova avaliação antes de promover instruções; o limite diário de uso local é preservado.
 
 ## Verificar
 
 ```bash
 python3 -m unittest discover -s tests -v
-# Opcional: teste real pago, atêÂ© oito chamadas, somente dados fictêÂ­cios.
+# Opcional: teste real pago, até oito chamadas, somente dados fictícios.
 python3 -m scripts.smoke_live
 ```
 
-[Plano](docs/PLANO-IMPLEMENTACAO.md) êÂ· [OperaêÂ§êÂ£o](docs/OPERACAO.md) êÂ· [ValidaêÂ§êÂ£o](docs/VALIDACAO.md) êÂ· [Changelog](CHANGELOG.md)
+[Plano](docs/PLANO-IMPLEMENTACAO.md) · [Operação](docs/OPERACAO.md) · [Validação](docs/VALIDACAO.md) · [Changelog](CHANGELOG.md)
 
-Projeto aberto e gratuito de pesquisa e educaêÂ§êÂ£o do [ARCKHÉ AI](https://ARCKHÉ AI).
+Projeto aberto e gratuito de pesquisa e educação do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rsi-copiloto).
 
-## MissêÂ£o e LOOP-R: dois ciclos conectados.
+## Missão e LOOP-R: dois ciclos conectados.
 
-VocêÂª define a missêÂ£o. A IA propêÂµe de uma a cinco etapas. Confira o plano e clique em ê¢â¬ÅAprovar plano e executar primeira etapaê¢â¬Â. A entrega aparece na mesma missêÂ£o, aguardando sua avaliaêÂ§êÂ£o.
+Você define a missão. A IA propõe de uma a cinco etapas. Confira o plano e clique em “Aprovar plano e executar primeira etapa”. A entrega aparece na mesma missão, aguardando sua avaliação.
 
-Clique em ê¢â¬ÅAprovar e executar prêÂ³xima etapaê¢â¬Â para o copiloto continuar usando a entrega e sua avaliaêÂ§êÂ£o. ê¢â¬ÅCorrigir esta etapaê¢â¬Â refaz o trabalho atual. VocêÂª tambêÂ©m pode pausar, recarregar a pêÂ¡gina e retomar. Salvar na memêÂ³ria êÂ© opcional: o histêÂ³rico da missêÂ£o jêÂ¡ êÂ© preservado.
+Clique em “Aprovar e executar próxima etapa” para o copiloto continuar usando a entrega e sua avaliação. “Corrigir esta etapa” refaz o trabalho atual. Você também pode pausar, recarregar a página e retomar. Salvar na memória é opcional: o histórico da missão já é preservado.
 
-**Executar ê¢â â Medir ê¢â â Criticar ê¢â â Propor ê¢â â Testar ê¢â â Validar ê¢â â Promover ê¢â â Repetir**
+**Executar → Medir → Criticar → Propor → Testar → Validar → Promover → Repetir**
 
-Ao concluir, veja sua nota mêÂ©dia e a quantidade de correêÂ§êÂµes. Clique em ê¢â¬ÅIniciar LOOP-R desta missêÂ£oê¢â¬Â. A IA recebe essas evidêÂªncias, critica as falhas e propêÂµe uma instruêÂ§êÂ£o candidata. No laboratêÂ³rio, compare atual e candidata, leia as respostas, registre seu parecer e sêÂ³ entêÂ£o promova.
+Ao concluir, veja sua nota média e a quantidade de correções. Clique em “Iniciar LOOP-R desta missão”. A IA recebe essas evidências, critica as falhas e propõe uma instrução candidata. No laboratório, compare atual e candidata, leia as respostas, registre seu parecer e só então promova.
 
-Novas missêÂµes usam a instruêÂ§êÂ£o promovida. MissêÂµes jêÂ¡ iniciadas mantêÂªm sua versêÂ£o. êâ° evoluêÂ§êÂ£o supervisionada de instruêÂ§êÂµes e procedimentos, sem treino dos pesos do modelo. Os trêÂªs testes gerais verificam estrutura; nêÂ£o comprovam ganho de qualidade ou resultado financeiro.
+Novas missões usam a instrução promovida. Missões já iniciadas mantêm sua versão. É evolução supervisionada de instruções e procedimentos, sem treino dos pesos do modelo. Os três testes gerais verificam estrutura; não comprovam ganho de qualidade ou resultado financeiro.
 
-Na demonstraêÂ§êÂ£o pêÂºblica, as entregas sêÂ£o exemplos programados. O fluxo completo funciona; para executar o conteêÂºdo da sua missêÂ£o com IA, use a versêÂ£o local.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Na demonstração pública, as entregas são exemplos programados. O fluxo completo funciona; para executar o conteúdo da sua missão com IA, use a versão local.
