@@ -43,7 +43,7 @@ The cycle improves instructions and processes, **not model weights**. Checks are
 
 ## Data
 
-SQLite is stored at `~/.local/share/rsi-copiloto/state.sqlite3`, outside the published directory. The API receives the request, profile, instruction, and up to five relevant memories. Backups contain data from all three workspaces: keep them private. Importing pauses recurring routines and requires a fresh evaluation before promoting instructions; the local daily usage limit is preserved.
+SQLite is stored at `~/.local/share/arckhe-rsi-copiloto/state.sqlite3`, outside the published directory. The API receives the request, profile, instruction, and up to five relevant memories. Backups contain data from all three workspaces: keep them private. Importing pauses recurring routines and requires a fresh evaluation before promoting instructions; the local daily usage limit is preserved.
 
 ## Verify
 

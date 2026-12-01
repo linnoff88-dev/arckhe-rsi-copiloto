@@ -82,7 +82,7 @@ def make_handler(service,port,token=None):
 def main():
     parser=argparse.ArgumentParser(description='RSI Copiloto — assistente local com IA supervisionada')
     parser.add_argument('--port',type=int,default=8765)
-    parser.add_argument('--db',default=os.getenv('RSI_DB',str(Path.home()/'.local/share/rsi-copiloto/state.sqlite3')))
+    parser.add_argument('--db',default=os.getenv('RSI_DB',str(Path.home()/'.local/share/arckhe-rsi-copiloto/state.sqlite3')))
     parser.add_argument('--no-scheduler',action='store_true')
     args=parser.parse_args()
     if not 1024<=args.port<=65535: parser.error('porta deve estar entre 1024 e 65535')

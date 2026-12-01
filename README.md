@@ -1,8 +1,8 @@
 ï»¿# RSI Copiloto
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -49,7 +49,7 @@ O ciclo melhora instruêÂ§êÂµes e processos, **nêÂ£o os pesos do m
 
 ## Dados
 
-SQLite em `~/.local/share/rsi-copiloto/state.sqlite3`, fora do diretêÂ³rio publicado. A API recebe demanda, perfil, instruêÂ§êÂ£o e atêÂ© cinco memêÂ³rias relevantes. Backup contêÂ©m dados dos trêÂªs espaêÂ§os: mantenha-o privado. Importar pausa recorrêÂªncias e exige nova avaliaêÂ§êÂ£o antes de promover instruêÂ§êÂµes; o limite diêÂ¡rio de uso local êÂ© preservado.
+SQLite em `~/.local/share/arckhe-rsi-copiloto/state.sqlite3`, fora do diretêÂ³rio publicado. A API recebe demanda, perfil, instruêÂ§êÂ£o e atêÂ© cinco memêÂ³rias relevantes. Backup contêÂ©m dados dos trêÂªs espaêÂ§os: mantenha-o privado. Importar pausa recorrêÂªncias e exige nova avaliaêÂ§êÂ£o antes de promover instruêÂ§êÂµes; o limite diêÂ¡rio de uso local êÂ© preservado.
 
 ## Verificar
 
@@ -80,6 +80,6 @@ Na demonstraêÂ§êÂ£o pêÂºblica, as entregas sêÂ£o exemplos pr
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

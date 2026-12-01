@@ -43,7 +43,7 @@ El ciclo mejora instrucciones y procesos, **no los pesos del modelo**. Las compr
 
 ## Datos
 
-SQLite en `~/.local/share/rsi-copiloto/state.sqlite3`, fuera del directorio publicado. La API recibe la solicitud, el perfil, la instrucción y hasta cinco memorias relevantes. La copia de seguridad contiene datos de los tres espacios: mantenla privada. La importación pausa las recurrencias y exige una nueva evaluación antes de activar instrucciones; se conserva el límite diario de uso local.
+SQLite en `~/.local/share/arckhe-rsi-copiloto/state.sqlite3`, fuera del directorio publicado. La API recibe la solicitud, el perfil, la instrucción y hasta cinco memorias relevantes. La copia de seguridad contiene datos de los tres espacios: mantenla privada. La importación pausa las recurrencias y exige una nueva evaluación antes de activar instrucciones; se conserva el límite diario de uso local.
 
 ## Verificar
 

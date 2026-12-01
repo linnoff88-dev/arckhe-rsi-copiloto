@@ -13,7 +13,7 @@ Credenciais sêo lidas em runtime na ordem: variável `OPENROUTER_API_KEY`, arqu
 | `RSI_MODEL` | `openai/gpt-5.4-nano` | ID do modelo no OpenRouter |
 | `RSI_DAILY_CALLS` | 50 | Tentativas por dia UTC; faixa 1–500 |
 | `RSI_ENV_FILE` | busca nos locais documentados | Arquivo existente com credencial |
-| `RSI_DB` / `--db` | `~/.local/share/rsi-copiloto/state.sqlite3` | Banco privado |
+| `RSI_DB` / `--db` | `~/.local/share/arckhe-rsi-copiloto/state.sqlite3` | Banco privado |
 | `--port` | 8765 | Porta local |
 | `--no-scheduler` | desligado | Desativa execuçêo automática de rotinas |
 
