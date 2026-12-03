@@ -55,7 +55,7 @@ python3 -m scripts.smoke_live
 
 [Plan (en portugués)](docs/PLANO-IMPLEMENTACAO.md) · [Operación (en portugués)](docs/OPERACAO.md) · [Validación (en portugués)](docs/VALIDACAO.md) · [Registro de cambios (en portugués)](CHANGELOG.md)
 
-Proyecto abierto y gratuito de investigación y educación de [ARCKHÉ AI](https://ARCKHÉ AI).
+Proyecto abierto y gratuito de investigación y educación de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
 
 ## Misión y LOOP-R: dos ciclos conectados.
 
