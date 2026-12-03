@@ -31,7 +31,7 @@ Serviço local `rsi-copiloto.service` ativo no systemd do usuário, credencial d
 | linnoff88-dev/rsi-copiloto | `78c97b0` | Sistema, guia e deploy inicial |
 | NeiMaldaner/portal | `2ba8504` | Projeto, novidade e guias EN/ES (id de traduçêo 10005) |
 | linnoff88-dev/ARCKHÉbuscas | `63da589` | Projeto no índice de busca |
-| linnoff88-dev/ARCKHÉpro | `63dd5e2` | Classificaçêo, base e catálogo PRO |
+| linnoff88-dev/ARCKHÉ AI | `63dd5e2` | Classificaçêo, base e catálogo PRO |
 
 Portal: aparece no quadro Últimas Atualizações de Projetos e nas seções de traduções EN/ES conforme o deploy automático via git. O grid de projetos está oculto na home; nêo foi religado. PRO recebe catálogo e busca. Nenhum painel ou status de Vercel foi consultado; a conclusêo dessa publicaçêo é o push no origin.
 
