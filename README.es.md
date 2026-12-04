@@ -6,7 +6,7 @@
 
 Asistente local con IA, memoria, tareas y ciclos de mejora supervisada para personas particulares, profesionales independientes y pequeñas empresas. **Proyecto separado de la [investigación RSI (en portugués)](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/)**.
 
-**[Probar demostración](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/arckhe-/app/es/)** · **[Guía de uso](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/es/)**
+**[Probar demostración](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/app/es/)** · **[Guía de uso](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/guia/es/)**
 
 La demostración usa ejemplos programados y almacenamiento del navegador. La versión local llama a una IA real mediante OpenRouter y guarda datos en SQLite. La interfaz de la demostración pública ya está disponible en PT/EN/ES; la guía y el README también están traducidos.
 
