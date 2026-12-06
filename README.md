@@ -55,7 +55,7 @@ python3 -m scripts.smoke_live
 
 [Plano](docs/PLANO-IMPLEMENTACAO.md) · [Operação](docs/OPERACAO.md) · [Validação](docs/VALIDACAO.md) · [Changelog](CHANGELOG.md)
 
-Projeto aberto e gratuito de pesquisa e educação do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rsi-copiloto).
+Projeto aberto e gratuito de pesquisa e educação do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rsi-copiloto/).
 
 ## Missão e LOOP-R: dois ciclos conectados.
 
